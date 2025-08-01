@@ -1,0 +1,24 @@
+/* Variables CSS pour les couleurs */
+:root {
+--primary-color: #c19c31;
+  --secondary-color: #a67c28;
+  --accent-color: #dcc968;
+  --success-color: #d1b13e;
+  --warning-color: #a67c28;
+  --danger-color: #855c23;
+  --light-bg: #faf9ec;
+  --dark-bg: #603f23;
+  --text-primary: #603f23;
+  --text-secondary: #855c23;
+  --white: #ffffff;
+  --shadow: 0 10px 25px rgba(96, 63, 35, 0.1);
+  --shadow-hover: 0 20px 40px rgba(96, 63, 35, 0.15);
+}
+
+/* Reset et styles de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+

@@ -1,0 +1,202 @@
+/* Reset CSS moderne et complet */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  line-height: 1.15;
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  tab-size: 4;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #603f23;
+  background: linear-gradient(135deg, #dcc968 0%, #c19c31 100%);
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Éléments de base */
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+  font-weight: inherit;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+ul, ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img, svg, video, canvas, audio, iframe, embed, object {
+  display: block;
+  max-width: 100%;
+}
+
+button, input, optgroup, select, textarea {
+  font-family: inherit;
+  font-size: 100%;
+  line-height: 1.15;
+  margin: 0;
+}
+
+button, input {
+  overflow: visible;
+}
+
+button, select {
+  text-transform: none;
+}
+
+button, [type="button"], [type="reset"], [type="submit"] {
+  -webkit-appearance: button;
+  appearance: button;
+}
+
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+button:-moz-focusring,
+[type="button"]:-moz-focusring,
+[type="reset"]:-moz-focusring,
+[type="submit"]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+fieldset {
+  padding: 0.35em 0.75em 0.625em;
+  margin: 0;
+  border: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+progress {
+  vertical-align: baseline;
+}
+
+textarea {
+  overflow: auto;
+}
+
+[type="checkbox"],
+[type="radio"] {
+  box-sizing: border-box;
+  padding: 0;
+}
+
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+[type="search"] {
+  -webkit-appearance: textfield;
+  appearance: textfield;
+  outline-offset: -2px;
+}
+
+[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  appearance: button;
+  font: inherit;
+}
+
+details {
+  display: block;
+}
+
+summary {
+  display: list-item;
+}
+
+template {
+  display: none;
+}
+
+[hidden] {
+  display: none;
+}
+
+/* Variables CSS pour les couleurs - Nouvelle palette */
+:root {
+  --color-50: #faf9ec;
+  --color-100: #f3f0ce;
+  --color-200: #ebe2a7;
+  --color-300: #dcc968;
+  --color-400: #d1b13e;
+  --color-500: #c19c31;
+  --color-600: #a67c28;
+  --color-700: #855c23;
+  --color-800: #704b23;
+  --color-900: #603f23;
+  --color-950: #372111;
+  
+  /* Couleurs sémantiques basées sur la nouvelle palette */
+  --primary-color: #c19c31;
+  --secondary-color: #a67c28;
+  --accent-color: #dcc968;
+  --success-color: #d1b13e;
+  --warning-color: #a67c28;
+  --danger-color: #855c23;
+  --light-bg: #faf9ec;
+  --dark-bg: #603f23;
+  --text-primary: #603f23;
+  --text-secondary: #855c23;
+  --white: #ffffff;
+  --shadow: 0 10px 25px rgba(96, 63, 35, 0.1);
+  --shadow-hover: 0 20px 40px rgba(96, 63, 35, 0.15);
+}
+
+/* Styles de base pour l'application */
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #dcc968 0%, #c19c31 100%);
+}
+
+/* Utilitaires */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

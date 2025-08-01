@@ -1,0 +1,302 @@
+/* Styles pour la section entreprise avec design diagonal */
+.entreprise-section {
+    position: relative;
+    margin-top: 4rem;
+    overflow: hidden;
+}
+
+.home-content {
+    position: relative;
+    background: linear-gradient(135deg, var(--dark-bg) 0%, #4a2f1a 50%, #3d2815 100%);
+    padding: 6rem 0;
+    transform: skewY(-3deg);
+    margin-top: -2rem;
+    margin-bottom: -2rem;
+}
+
+.home-content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, rgba(96, 63, 35, 0.3) 0%, rgba(96, 63, 35, 0.1) 100%);
+    z-index: 1;
+}
+
+.home-content-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.entreprise-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    transform: skewY(3deg);
+    margin-bottom: 2%;
+}
+
+.entreprise-text {
+    color: var(--white);
+    text-align: center;
+}
+
+.entreprise-text h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+    text-shadow: 2px 2px 4px rgba(96, 63, 35, 0.3);
+}
+
+.entreprise-description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 3rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: var(--light-bg);
+}
+
+/* Styles pour le résumé avec images */
+.resume-section {
+    margin-top: 4rem;
+}
+
+.resume-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.resume-card {
+    background: rgba(193, 156, 49, 0.1);
+    border-radius: 20px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(193, 156, 49, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resume-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--primary-color);
+}
+
+.resume-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.resume-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.resume-card:hover .resume-image img {
+    transform: scale(1.05);
+}
+
+.resume-content {
+    padding: 2rem;
+}
+
+.resume-content h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.resume-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--light-bg);
+}
+
+.learn-more-section {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.learn-more-btn {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--white);
+    border: none;
+    padding: 1.2rem 2.5rem;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.learn-more-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+    background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+}
+
+.savoir-faire {
+    margin-bottom: 4rem;
+}
+
+.savoir-faire h3 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+.expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.expertise-item {
+    background: rgba(193, 156, 49, 0.1);
+    padding: 2rem;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(193, 156, 49, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.expertise-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--primary-color);
+}
+
+.expertise-item h4 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.expertise-item p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--light-bg);
+}
+
+.valeurs {
+    margin-top: 4rem;
+}
+
+.valeurs h3 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+.valeurs ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.valeurs li {
+    background: rgba(193, 156, 49, 0.1);
+    padding: 1.5rem;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(193, 156, 49, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.valeurs li:hover {
+    transform: translateX(5px);
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow);
+}
+
+.valeurs strong {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .home-content {
+        transform: skewY(-2deg);
+        padding: 4rem 0;
+    }
+    
+    .entreprise-content {
+        transform: skewY(2deg);
+        padding: 0 1rem;
+    }
+    
+    .entreprise-text h2 {
+        font-size: 2rem;
+    }
+    
+    .resume-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .resume-image {
+        height: 200px;
+    }
+    
+    .expertise-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .valeurs ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-content {
+        transform: skewY(-1deg);
+        padding: 3rem 0;
+    }
+    
+    .entreprise-content {
+        transform: skewY(1deg);
+    }
+    
+    .entreprise-text h2 {
+        font-size: 1.8rem;
+    }
+    
+    .entreprise-description {
+        font-size: 1rem;
+    }
+    
+    .resume-content {
+        padding: 1.5rem;
+    }
+    
+    .learn-more-btn {
+        padding: 1rem 2rem;
+        font-size: 1rem;
+    }
+}
